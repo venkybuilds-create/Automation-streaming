@@ -466,5 +466,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261129-104731-short",
+  "stage": "script",
+  "ts": "2026-11-29T10:47:31+00:00",
+  "kind": "myth",
+  "target": "short",
+  "topic": "Panchatantra",
+  "formula": "contrarian",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
