@@ -492,5 +492,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261129-204908-reel",
+  "stage": "script",
+  "ts": "2026-11-29T20:49:08+00:00",
+  "kind": "reel",
+  "target": "reel",
+  "topic": "sad",
+  "formula": "direct_question",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
