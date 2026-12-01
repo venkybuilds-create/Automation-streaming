@@ -518,5 +518,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261201-194241-short",
+  "stage": "script",
+  "ts": "2026-12-01T19:42:42+00:00",
+  "kind": "tech",
+  "target": "short",
+  "topic": "electric vehicles",
+  "formula": "emotion_mirror",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
