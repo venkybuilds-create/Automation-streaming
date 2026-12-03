@@ -544,5 +544,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261203-005024-short",
+  "stage": "script",
+  "ts": "2026-12-03T00:50:24+00:00",
+  "kind": "myth",
+  "target": "short",
+  "topic": "Savitri-Satyavan",
+  "formula": "nobody_tells_you",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
