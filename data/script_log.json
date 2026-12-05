@@ -596,5 +596,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261205-204857-reel",
+  "stage": "script",
+  "ts": "2026-12-05T20:48:57+00:00",
+  "kind": "reel",
+  "target": "reel",
+  "topic": "self-belief",
+  "formula": "story_in_medias_res",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
