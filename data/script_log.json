@@ -622,5 +622,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261206-122532-long",
+  "stage": "script",
+  "ts": "2026-12-06T12:25:32+00:00",
+  "kind": "tech",
+  "target": "long",
+  "topic": "artificial intelligence news",
+  "formula": "nobody_tells_you",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
