@@ -504,5 +504,16 @@
   "seconds_video": 15.1,
   "status": "ok",
   "seconds": 4.7
+ },
+ {
+  "run_id": "20261206-104038-short",
+  "stage": "render",
+  "ts": "2026-12-06T10:40:42+00:00",
+  "kind": "myth",
+  "target": "short",
+  "file": "/home/runner/work/Automation-streaming/Automation-streaming/output/20261206-104038-short/final.mp4",
+  "seconds_video": 14.4,
+  "status": "ok",
+  "seconds": 5.3
  }
 ]
