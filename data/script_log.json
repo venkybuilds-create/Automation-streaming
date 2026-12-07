@@ -635,5 +635,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261207-115258-short",
+  "stage": "script",
+  "ts": "2026-12-07T11:52:59+00:00",
+  "kind": "myth",
+  "target": "short",
+  "topic": "Tenali-Rama",
+  "formula": "secret_reveal",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
