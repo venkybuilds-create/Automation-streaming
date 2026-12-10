@@ -687,5 +687,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261210-033036-reel",
+  "stage": "script",
+  "ts": "2026-12-10T03:30:36+00:00",
+  "kind": "reel",
+  "target": "reel",
+  "topic": "love",
+  "formula": "direct_question",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
