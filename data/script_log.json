@@ -765,5 +765,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261213-181645-long",
+  "stage": "script",
+  "ts": "2026-12-13T18:16:46+00:00",
+  "kind": "rhyme",
+  "target": "long",
+  "topic": "moon",
+  "formula": "contrarian",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
