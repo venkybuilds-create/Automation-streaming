@@ -647,5 +647,16 @@
   "seconds_video": 14.0,
   "status": "ok",
   "seconds": 3.1
+ },
+ {
+  "run_id": "20261214-035719-reel",
+  "stage": "render",
+  "ts": "2026-12-14T03:57:24+00:00",
+  "kind": "reel",
+  "target": "reel",
+  "file": "/home/runner/work/Automation-streaming/Automation-streaming/output/20261214-035719-reel/final.mp4",
+  "seconds_video": 15.1,
+  "status": "ok",
+  "seconds": 5.6
  }
 ]
