@@ -856,5 +856,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261217-180030-reel",
+  "stage": "script",
+  "ts": "2026-12-17T18:00:31+00:00",
+  "kind": "reel",
+  "target": "reel",
+  "topic": "hardworking",
+  "formula": "curiosity_gap",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
