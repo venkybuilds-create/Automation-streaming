@@ -869,5 +869,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261218-083610-short",
+  "stage": "script",
+  "ts": "2026-12-18T08:36:10+00:00",
+  "kind": "tech",
+  "target": "short",
+  "topic": "cybersecurity",
+  "formula": "contrarian",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
