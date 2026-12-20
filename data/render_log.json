@@ -768,5 +768,16 @@
   "seconds_video": 14.4,
   "status": "ok",
   "seconds": 5.5
+ },
+ {
+  "run_id": "20261220-094026-long",
+  "stage": "render",
+  "ts": "2026-12-20T09:40:29+00:00",
+  "kind": "myth",
+  "target": "long",
+  "file": "/home/runner/work/Automation-streaming/Automation-streaming/output/20261220-094026-long/final.mp4",
+  "seconds_video": 14.4,
+  "status": "ok",
+  "seconds": 4.1
  }
 ]

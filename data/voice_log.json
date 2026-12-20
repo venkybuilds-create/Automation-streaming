@@ -707,5 +707,15 @@
   "seconds_audio": 14.4,
   "status": "ok",
   "seconds": 4.1
+ },
+ {
+  "run_id": "20261220-094026-long",
+  "stage": "voice",
+  "ts": "2026-12-20T09:40:27+00:00",
+  "kind": "myth",
+  "voice": "te-IN-MohanNeural",
+  "seconds_audio": 14.4,
+  "status": "ok",
+  "seconds": 2.6
  }
 ]

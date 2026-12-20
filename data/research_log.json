@@ -566,5 +566,13 @@
   "seeds": 7,
   "status": "ok",
   "seconds": 0.5
+ },
+ {
+  "run_id": "20261220-094026-long",
+  "stage": "research",
+  "ts": "2026-12-20T09:40:26+00:00",
+  "seeds": 7,
+  "status": "ok",
+  "seconds": 0.8
  }
 ]
