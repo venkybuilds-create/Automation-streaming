@@ -350,5 +350,13 @@
   "videos": 0,
   "status": "ok",
   "seconds": 0.1
+ },
+ {
+  "run_id": "20261222-224326-analytics",
+  "stage": "analytics",
+  "ts": "2026-12-22T22:43:26+00:00",
+  "videos": 0,
+  "status": "ok",
+  "seconds": 0.1
  }
 ]
