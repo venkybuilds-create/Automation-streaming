@@ -747,5 +747,15 @@
   "seconds_audio": 14.0,
   "status": "ok",
   "seconds": 3.7
+ },
+ {
+  "run_id": "20261223-085826-short",
+  "stage": "voice",
+  "ts": "2026-12-23T08:58:26+00:00",
+  "kind": "rhyme",
+  "voice": "te-IN-ShrutiNeural",
+  "seconds_audio": 14.0,
+  "status": "ok",
+  "seconds": 4.0
  }
 ]
