@@ -834,5 +834,16 @@
   "fallback": 5,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261224-090646-short",
+  "stage": "footage",
+  "ts": "2026-12-24T09:06:48+00:00",
+  "kind": "myth",
+  "local": 0,
+  "pexels": 0,
+  "fallback": 5,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
