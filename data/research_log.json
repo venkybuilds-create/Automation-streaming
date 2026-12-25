@@ -630,5 +630,13 @@
   "seeds": 7,
   "status": "ok",
   "seconds": 0.7
+ },
+ {
+  "run_id": "20261225-185608-reel",
+  "stage": "research",
+  "ts": "2026-12-25T18:56:08+00:00",
+  "seeds": 7,
+  "status": "ok",
+  "seconds": 0.5
  }
 ]

@@ -1025,5 +1025,18 @@
   "dry_run": true,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261225-185608-reel",
+  "stage": "script",
+  "ts": "2026-12-25T18:56:08+00:00",
+  "kind": "reel",
+  "target": "reel",
+  "topic": "parents",
+  "formula": "nobody_tells_you",
+  "lines": 5,
+  "dry_run": true,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
