@@ -845,5 +845,16 @@
   "seconds_video": 14.4,
   "status": "ok",
   "seconds": 4.6
+ },
+ {
+  "run_id": "20261225-091821-short",
+  "stage": "render",
+  "ts": "2026-12-25T09:18:24+00:00",
+  "kind": "tech",
+  "target": "short",
+  "file": "/home/runner/work/Automation-streaming/Automation-streaming/output/20261225-091821-short/final.mp4",
+  "seconds_video": 14.0,
+  "status": "ok",
+  "seconds": 4.1
  }
 ]
