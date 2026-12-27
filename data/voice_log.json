@@ -827,5 +827,15 @@
   "seconds_audio": 14.0,
   "status": "ok",
   "seconds": 2.8
+ },
+ {
+  "run_id": "20261227-181228-reel",
+  "stage": "voice",
+  "ts": "2026-12-27T18:12:29+00:00",
+  "kind": "reel",
+  "voice": "te-IN-MohanNeural",
+  "seconds_audio": 15.1,
+  "status": "ok",
+  "seconds": 3.1
  }
 ]
