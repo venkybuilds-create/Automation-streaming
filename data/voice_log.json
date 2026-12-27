@@ -817,5 +817,15 @@
   "seconds_audio": 14.4,
   "status": "ok",
   "seconds": 2.1
+ },
+ {
+  "run_id": "20261227-103845-long",
+  "stage": "voice",
+  "ts": "2026-12-27T10:38:46+00:00",
+  "kind": "tech",
+  "voice": "te-IN-ShrutiNeural",
+  "seconds_audio": 14.0,
+  "status": "ok",
+  "seconds": 2.8
  }
 ]
