@@ -28,6 +28,27 @@ def build_prompt(kind, target, topic, formula, fdesc):
     return (f"{base}\nLanguage: {lang}.\nLines: exactly about {n}. Line 1 is the HOOK, spoken in the first 2 seconds, formula '{formula}': {fdesc}\n"
             f"Short lines (under 14 words). Reference style notes:\n{notes()}\n{SCHEMA}")
 
+def validate_script(script):
+    if not isinstance(script, dict):
+        raise ValueError("Script must be an object")
+    for key in ("title", "caption"):
+        if not isinstance(script.get(key), str) or not script[key].strip():
+            raise ValueError("Missing script field: " + key)
+    lines = script.get("lines")
+    if not isinstance(lines, list) or not lines:
+        raise ValueError("Script has no scenes")
+    for line in lines:
+        if not isinstance(line, dict) or any(
+            not isinstance(line.get(k), str) or not line[k].strip()
+            for k in ("text", "visual")
+        ):
+            raise ValueError("Invalid scene")
+    if not isinstance(script.get("hashtags"), list) or not all(
+        isinstance(tag, str) for tag in script["hashtags"]
+    ):
+        raise ValueError("Invalid hashtags")
+    return script
+
 def fallback(kind, topic):
     lines = ["ఈ రోజు నీకు ఎవరూ చెప్పని నిజం ఇది.", "ఓడిపోయావని ఆగిపోకు.", "ప్రతి కష్టం నిన్ను బలంగా మారుస్తుంది.",
              "ఈ రోజు నీ మొదటి అడుగు వెయ్యి.", "కలలు నిజమవుతాయి, నువ్వు ఆగకపోతే."]
@@ -41,7 +62,9 @@ def run(run_id, kind, target, theme=None):
         txt = gemini(build_prompt(kind, target, topic, formula, fdesc),
                      "You are a viral short-form scriptwriter for a faceless Telugu channel.", search=(kind == "tech"))
         script = parse_json(txt) if txt else fallback(kind, topic)
-        script.update(kind=kind, target=target, topic=topic, formula=formula)
+        validate_script(script)
+        script.update(kind=kind, target=target, topic=topic, formula=formula,
+                      verification_status="pending_human_review", dry_run=txt is None)
         rec.update(topic=topic, formula=formula, lines=len(script["lines"]), dry_run=txt is None)
         write_json("used_topics.json", (read_json("used_topics.json", []) + [topic])[-60:])
     return script
