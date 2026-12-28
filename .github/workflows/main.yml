@@ -44,16 +44,10 @@ jobs:
         if: steps.t.outputs.target != 'analytics'
         run: |
           KIND="${{ inputs.kind }}"
-          python run.py make --target "${{ steps.t.outputs.target }}" ${KIND:+--kind "$KIND"} --publish
+          python run.py make --target "${{ steps.t.outputs.target }}" ${KIND:+--kind "$KIND"}
       - name: Analytics
         if: steps.t.outputs.target == 'analytics'
         run: python run.py analytics
-      - name: Instagram Reel (needs a PUBLIC repo so Meta can fetch the video)
-        if: steps.t.outputs.target == 'reel' && env.IG_ACCESS_TOKEN != ''
-        run: |
-          ID="${{ steps.mk.outputs.run_id }}"
-          gh release create "r-$ID" "output/$ID/final.mp4#video.mp4" --title "$ID" --notes "auto"
-          python run.py publish-ig --run-id "$ID" --url "https://github.com/${{ github.repository }}/releases/download/r-$ID/video.mp4"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
