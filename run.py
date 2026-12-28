@@ -27,8 +27,8 @@ def make(a):
     final = render.run(run_id, s, d)
     (d / "meta.json").write_text(json.dumps({k: v for k, v in s.items() if k != "lines"}, ensure_ascii=False))
     (d / "script.json").write_text(json.dumps(s, ensure_ascii=False, indent=1))
-    if a.publish and a.target != "reel" and os.environ.get("YT_REFRESH_TOKEN"):
-        publish.youtube(run_id, s, final)
+    if a.publish:
+        print("Automatic publishing disabled: review the rendered video first.", file=sys.stderr)
     print(run_id)
     if os.environ.get("GITHUB_OUTPUT"):
         open(os.environ["GITHUB_OUTPUT"], "a").write(f"run_id={run_id}\n")
@@ -49,8 +49,7 @@ def main():
     if a.cmd == "make":
         make(a)
     elif a.cmd == "publish-ig":
-        s = json.loads((common.OUT / a.run_id / "script.json").read_text(encoding="utf-8"))
-        publish.instagram(a.run_id, s, a.url)
+        p.error("Instagram publishing disabled pending an approval workflow.")
     else:
         analytics.run(datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d-%H%M%S") + "-analytics")
 
