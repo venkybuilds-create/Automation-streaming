@@ -688,5 +688,15 @@
   "outliers": 0,
   "status": "ok",
   "seconds": 0.7
+ },
+ {
+  "run_id": "20261229-202019-reel",
+  "stage": "research",
+  "ts": "2026-12-29T20:20:19+00:00",
+  "seeds": 7,
+  "competitor_status": "not_configured",
+  "outliers": 0,
+  "status": "ok",
+  "seconds": 0.5
  }
 ]
