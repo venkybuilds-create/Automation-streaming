@@ -922,5 +922,16 @@
   "fallback": 5,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261229-103048-short",
+  "stage": "footage",
+  "ts": "2026-12-29T10:30:53+00:00",
+  "kind": "tech",
+  "local": 0,
+  "pexels": 0,
+  "fallback": 5,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
