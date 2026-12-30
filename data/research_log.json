@@ -698,5 +698,15 @@
   "outliers": 0,
   "status": "ok",
   "seconds": 0.5
+ },
+ {
+  "run_id": "20261230-094145-short",
+  "stage": "research",
+  "ts": "2026-12-30T09:41:45+00:00",
+  "seeds": 7,
+  "competitor_status": "not_configured",
+  "outliers": 0,
+  "status": "ok",
+  "seconds": 0.4
  }
 ]
