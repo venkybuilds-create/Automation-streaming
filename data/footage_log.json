@@ -966,5 +966,16 @@
   "fallback": 5,
   "status": "ok",
   "seconds": 0.0
+ },
+ {
+  "run_id": "20261231-200610-reel",
+  "stage": "footage",
+  "ts": "2026-12-31T20:06:14+00:00",
+  "kind": "reel",
+  "local": 0,
+  "pexels": 0,
+  "fallback": 5,
+  "status": "ok",
+  "seconds": 0.0
  }
 ]
