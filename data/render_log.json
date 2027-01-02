@@ -999,5 +999,16 @@
   "seconds_video": 15.1,
   "status": "ok",
   "seconds": 5.6
+ },
+ {
+  "run_id": "20270102-092756-short",
+  "stage": "render",
+  "ts": "2027-01-02T09:27:58+00:00",
+  "kind": "rhyme",
+  "target": "short",
+  "file": "/home/runner/work/Automation-streaming/Automation-streaming/output/20270102-092756-short/final.mp4",
+  "seconds_video": 14.0,
+  "status": "ok",
+  "seconds": 4.0
  }
 ]
